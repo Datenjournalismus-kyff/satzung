@@ -1,10 +1,7 @@
 ---
-title: "Beschlussvorlage – Neufassung der Satzung"
-verein: "Jägerschaft Kyffhäuser e.V."
-versammlung: "Jahreshauptversammlung am 12.02.2027, 19:00 Uhr, Jugendclub Bretleben"
-top: "TOP 10"
-einbringer: "Vorstand"
-stand: "02.12.2026"
+title: Beschlussvorlage – Neufassung der Satzung
+layout: default
+permalink: /beschlussvorlage/
 ---
 
 # Beschlussvorlage – Neufassung der Satzung
