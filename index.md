@@ -16,10 +16,10 @@ layout: default
 
 # Synopse zur Neufassung der Satzung
 
-**Jägerschaft Kyffhäuser e.V. · Jahreshauptversammlung am 22. Februar 2027, TOP 10**  
+**Jägerschaft Kyffhäuser e.V. · Jahreshauptversammlung am 12. Februar 2027, TOP 10**  
 Stand: 1. Dezember 2026
 
-Diese Synopse stellt die geltende Satzung (linke Spalte) der vorgeschlagenen Neufassung (rechte Spalte) gegenüber. Die Mitgliederversammlung am 22. Februar 2027 beschließt über die Neufassung unter TOP 10.
+Diese Synopse stellt die geltende Satzung (linke Spalte) der vorgeschlagenen Neufassung (rechte Spalte) gegenüber. Die Mitgliederversammlung am 12. Februar 2027 beschließt über die Neufassung unter TOP 10.
 
 Die Neufassung setzt die Vorgaben der Abgabenordnung (AO) für gemeinnützige Vereine um. Sie ändert außerdem den Sitz, die Zusammensetzung des Vorstands, die Bekanntmachung der Einladung, die Beiträge und die Auflösung. Die Paragraphen erhalten eine neue Nummerierung (§§ 1–17 statt §§ 1–14).
 
