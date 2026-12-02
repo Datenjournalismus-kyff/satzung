@@ -27,7 +27,7 @@ Eine gedruckte Fassung liegt bei der Versammlung aus. Mitglieder ohne Internetzu
 
 **Unterlagen zu TOP 10**
 
-- [Beschlussvorlage](beschlussvorlage) – darüber stimmt die Versammlung ab
+- [Beschlussvorlage](Beschlussvorlage_Satzung_JHV2027.md) – darüber stimmt die Versammlung ab
 - [Synopse als PDF herunterladen](Synopse_Satzung_Jaegerschaft_Kyffhaeuser.pdf)
   
 ## Übersicht der inhaltlichen Änderungen
