@@ -23,10 +23,13 @@ Diese Synopse stellt die geltende Satzung (linke Spalte) der vorgeschlagenen Neu
 
 Die Neufassung setzt die Vorgaben der Abgabenordnung (AO) für gemeinnützige Vereine um. Sie ändert außerdem den Sitz, die Zusammensetzung des Vorstands, die Bekanntmachung der Einladung, die Beiträge und die Auflösung. Die Paragraphen erhalten eine neue Nummerierung (§§ 1–17 statt §§ 1–14).
 
-Eine gedruckte Fassung liegt bei der Versammlung aus. Mitglieder ohne Internetzugang erhalten die Synopse auf Anfrage beim Vorstand.
+Eine gedruckte Fassung liegt bei der Versammlung aus. Mitglieder ohne Internetzugang erhalten die Unterlagen auf Anfrage beim Vorstand.
 
-[Synopse als PDF herunterladen](Synopse_Satzung_Jaegerschaft_Kyffhaeuser.pdf)
+**Unterlagen zu TOP 10**
 
+- [Beschlussvorlage](beschlussvorlage) – darüber stimmt die Versammlung ab
+- [Synopse als PDF herunterladen](Synopse_Satzung_Jaegerschaft_Kyffhaeuser.pdf)
+  
 ## Übersicht der inhaltlichen Änderungen
 
 | Bisher | Neu | Änderung |
@@ -105,4 +108,4 @@ Eine gedruckte Fassung liegt bei der Versammlung aus. Mitglieder ohne Internetzu
 
 ---
 
-*Grundlage: eingetragene Satzung (Papierfassung) und Entwurf der Neufassung, der dem Finanzamt Mühlhausen zur Prüfung vorlag. Stellen der bisherigen Fassung, die nicht vorlagen, sind markiert. Maßgeblich ist der Wortlaut der Beschlussvorlage.*
+*Grundlage: eingetragene Satzung (Papierfassung) und Entwurf der Neufassung, der dem Finanzamt Mühlhausen zur Prüfung vorlag. Stellen der bisherigen Fassung, die nicht vorlagen, sind markiert. Maßgeblich ist der Wortlaut der [Beschlussvorlage](beschlussvorlage).*
